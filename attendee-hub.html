@@ -1,5 +1,5 @@
 <!doctype html>
-<html>
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -407,6 +407,19 @@ main.attendee-magical>.attendee-visit-intro{max-width:1116px;border:1px solid #d
 </style>
 
 <link rel="stylesheet" href="gacc-unified-charcoal-gold-20261102.css?v=1">
+<style>
+.attendee-visit { color-scheme: dark; color: #f4eee6; background: radial-gradient(ellipse at 85% 0%, #2e271d, transparent 55%), #10151c; border: 1px solid #887149; border-radius: 16px; padding: clamp(22px, 5vw, 64px); margin: 28px auto; }
+.attendee-visit .visit-kicker { color: #d5b77b; font-size: .875rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+.attendee-visit h1 { color: #f4eee6; font: 400 clamp(2.5rem, 6vw, 5.2rem)/1.04 Georgia, serif; margin: .2em 0 .3em; }
+.attendee-visit p { color: #ebeef0; font-size: 1rem; line-height: 1.55; margin: 0 0 .65em; }
+.attendee-visit .visit-facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: 12px; margin: 26px 0; }
+.attendee-visit .visit-fact { padding: 18px; border: 1px solid #887149; border-radius: 10px; background: #080b0f; }
+.attendee-visit h2 { color: #d5b77b; font: 400 1.45rem/1.2 Georgia, serif; margin: 0 0 .55em; }
+.attendee-visit .visit-links { display: flex; flex-wrap: wrap; gap: 10px; }
+.attendee-visit .visit-links a { display: inline-flex; align-items: center; min-height: 44px; padding: 8px 14px; border: 1px solid #d5b77b; border-radius: 6px; color: #f4eee6; text-decoration: none; font-weight: 700; }
+.attendee-visit .visit-links a:first-child, .attendee-visit .visit-links a:hover { background: #d5b77b; color: #080b0f; }
+.attendee-visit a:focus-visible { outline: 3px solid #f4eee6; outline-offset: 4px; }
+</style>
 </head>
 
 <body class="attendee-hub-page gacc-unified-luxe gacc-page-attendee">
@@ -451,8 +464,35 @@ main.attendee-magical>.attendee-visit-intro{max-width:1116px;border:1px solid #d
 
 <main class="attendee-magical">
 
+<section class="attendee-visit" aria-labelledby="visit-title">
+  <p class="visit-kicker">Great American Coin &amp; Collectibles Show</p>
+  <h1 id="visit-title">Plan your GACC visit</h1>
+  <p><strong>October 27–30, 2027</strong> · Donald E. Stephens Convention Center</p>
+  <p>5555 N. River Road, Rosemont, Illinois</p>
+  <div class="visit-facts">
+    <div class="visit-fact">
+      <h2>Public admission</h2>
+      <p><strong>$11.20</strong> single day<br><strong>$15</strong> advance three-day pass</p>
+    </div>
+    <div class="visit-fact">
+      <h2>Public show hours</h2>
+      <p>Thu–Fri, Oct. 28–29 · 10 AM–6 PM<br>Sat, Oct. 30 · 9 AM–3 PM</p>
+    </div>
+    <div class="visit-fact">
+      <h2>Wednesday preview</h2>
+      <p>Oct. 27 is reserved for V.I.P. Early and Equal Access passholders. Public admission begins Thursday.</p>
+    </div>
+  </div>
+  <nav class="visit-links" aria-label="Plan your visit">
+    <a href="floor-map.html">Floor Map &amp; Dealers</a>
+    <a href="hotels.html">Hotels</a>
+    <a href="#attendee-arrival-heading">Parking &amp; Accessibility</a>
+    <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Donald+E.+Stephens+Convention+Center,+5555+N+River+Rd,+Rosemont,+IL+60018">Get Directions</a>
+  </nav>
+</section>
+
 <section class="approved-attendee" aria-labelledby="approved-attendee-title">
-  <h1 class="approved-sr-only" id="approved-attendee-title">GACC 2027 Attendee Hub</h1>
+  <h2 class="approved-sr-only" id="approved-attendee-title">GACC 2027 Attendee Guide</h2>
   <div class="approved-poster-frame">
     <img class="approved-poster-image" src="GACC-2027-Attendee-Hub-Final.png" alt="GACC 2027 Attendee Hub event guide: Chicago skyline, October 27–30, 2027, admission fees ($15 advance three-day pass or $11.20 single day), public hours, and optional V.I.P. Early &amp; Equal Access options." width="1024" height="1536" fetchpriority="high">
     <a class="approved-poster-action approved-details-action" href="#vip-access-details" aria-controls="vip-access-details" aria-expanded="false" aria-label="View full V.I.P. Early and Equal Access schedule"></a>
