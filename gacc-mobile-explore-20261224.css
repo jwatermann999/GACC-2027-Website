@@ -1,0 +1,38 @@
+/* Mobile header matched to the GACC home page; original desktop headers remain intact. */
+.gacc-matched-mobile{display:none}
+@media(max-width:1050px){
+html body .gacc-2027-header{display:none!important}
+html body .gacc-matched-mobile{display:block!important;width:100%;font-family:Arial,Helvetica,sans-serif;box-sizing:border-box}
+.gacc-matched-mobile *{box-sizing:border-box}
+.gacc-matched-dates{width:100%;padding:8px 3px 9px;text-align:center;background:linear-gradient(90deg,#fdf9fa 0%,#fff 50%,#edf5fb 100%);color:#193754;border-top:4px solid #b8273b;border-bottom:4px solid #d2af70}
+.gacc-matched-kicker{display:block;margin:0 0 5px;font:bold 9px/1.2 Arial,sans-serif;text-transform:uppercase;letter-spacing:.15em;color:#a72537}
+.gacc-matched-date-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));width:min(100%,1060px);margin:auto}
+.gacc-matched-date-item{min-width:0;display:flex;flex-direction:column;align-items:center;gap:2px;padding:1px 2px}
+.gacc-matched-date-item+.gacc-matched-date-item{border-left:1px solid #b7cadb}
+.gacc-matched-year{display:block;font:400 clamp(23px,6vw,29px)/1 Georgia,serif;letter-spacing:.02em;color:#183c6b}
+.gacc-matched-date-item:first-child .gacc-matched-year,.gacc-matched-date-item:last-child .gacc-matched-year{color:#a82438}
+.gacc-matched-dates time{white-space:nowrap;font:600 clamp(10px,2.8vw,13px)/1.2 Arial,sans-serif;color:#193754}
+.gacc-matched-navshell{width:100%;background:linear-gradient(118deg,#0a101a 0%,#162337 49%,#080d16 100%);border-top:3px solid white;border-bottom:2px solid #cba65f;padding:10px 12px 12px;box-shadow:0 6px 25px #0003}
+.gacc-matched-details{display:none}
+.gacc-matched-wide{display:flex;flex-direction:column;gap:9px;padding:10px 0}
+.gacc-matched-wide-actions,.gacc-matched-wide-links{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;padding:0!important;margin:0!important;border:0!important;background:none!important}
+.gacc-matched-wide-links{grid-template-columns:repeat(4,minmax(0,1fr))}
+.gacc-matched-wide a{display:flex;align-items:center;justify-content:center;min-height:44px;padding:8px 6px;border:1px solid #8f774c;border-radius:7px;background:linear-gradient(155deg,#1d2530,#0d131b);color:white;font:700 12px/1.25 Arial,sans-serif;text-decoration:none;text-align:center}
+.gacc-matched-wide a[aria-current=page]{color:#ffe1a3;border-color:#d7b97a;background:linear-gradient(145deg,#383021,#171b21)}
+.gacc-matched-wide-actions a{color:#15365d;background:linear-gradient(140deg,#fffdf6,#e8eff7);border-color:#d0a65b;font-size:13px}
+@media(max-width:680px){.gacc-matched-wide-links{grid-template-columns:repeat(2,minmax(0,1fr))}}
+}
+@media(max-width:600px), (display-mode:standalone) and (max-width:1050px){
+.gacc-matched-wide{display:none!important}
+.gacc-matched-details{display:block!important;width:100%;margin:10px 0 12px;padding:0;border:0}
+.gacc-matched-details>summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;min-height:56px;gap:10px;padding:12px 16px;background:linear-gradient(115deg,#214e81,#12315a 72%,#204a7b)!important;color:#fff!important;border:2px solid #e4c484!important;border-radius:9px;font:700 16px/1.25 Arial,sans-serif;text-shadow:0 1px 2px #07172d;box-shadow:inset 0 1px 0 #ffffff30,0 8px 22px #081d3552}
+.gacc-matched-details>summary::-webkit-details-marker{display:none}
+.gacc-matched-details>summary::marker{content:""}
+.gacc-matched-details>summary::after{content:"☰";font-size:22px;line-height:1;color:#fff}
+.gacc-matched-details[open]>summary::after{content:"✕"}
+.gacc-matched-details:not([open])>.gacc-matched-menu-links{display:none!important}
+.gacc-matched-menu-links{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin:8px 0 0!important;padding:10px!important;background:#f4f7fc!important;border:1px solid #d9b878!important;border-radius:8px;max-height:65vh;overflow-y:auto;overscroll-behavior:contain}
+.gacc-matched-menu-links a{display:flex;align-items:center;justify-content:center;min-width:0;min-height:42px;padding:9px 6px;background:#fff!important;border:1px solid #d2b16d!important;border-radius:5px;color:#153962!important;text-align:center;text-decoration:none;font:600 13px/1.25 Arial,sans-serif}
+.gacc-matched-menu-links a[aria-current=page]{background:#e7f0fb!important;border-color:#9c7739!important;color:#153962!important}
+.gacc-matched-menu-links a:hover,.gacc-matched-menu-links a:focus-visible{background:#e7f0fb!important}
+}
