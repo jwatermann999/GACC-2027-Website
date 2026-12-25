@@ -1,0 +1,78 @@
+/* Consistent GACC contact information at the bottom of all public event pages. */
+html body > .gacc-contact-footer {
+  box-sizing:border-box!important;
+  display:block!important;
+  position:relative!important;
+  width:100%!important;
+  max-width:none!important;
+  margin:0!important;
+  padding:29px 20px 30px!important;
+  border:0!important;
+  border-radius:0!important;
+  border-top:2px solid #d2ad6c!important;
+  background:linear-gradient(125deg,#142e50 0%,#0a1c33 53%,#17375b 100%)!important;
+  color:#f7f4ec!important;
+  text-align:left!important;
+  font:400 15px/1.6 Arial,Helvetica,sans-serif!important;
+  text-transform:none!important;
+  letter-spacing:normal!important;
+  box-shadow:none!important;
+}
+html body > .gacc-contact-footer *{box-sizing:border-box}
+html body > .gacc-contact-footer .gacc-contact-footer-inner {
+  display:grid!important;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:24px!important;
+  width:100%!important;
+  max-width:1100px!important;
+  margin:0 auto!important;
+  align-items:start!important;
+}
+html body > .gacc-contact-footer .gacc-contact-footer-column {
+  padding:0 20px 0 0!important;
+  min-width:0!important;
+  margin:0!important;
+}
+html body > .gacc-contact-footer .gacc-contact-footer-column+.gacc-contact-footer-column{
+  border-left:1px solid #d6b77a60!important;
+  padding-left:24px!important;
+}
+html body > .gacc-contact-footer h2{
+  margin:0 0 7px!important;
+  padding:0!important;
+  color:#f1d294!important;
+  font:700 17px/1.35 Georgia,'Times New Roman',serif!important;
+  text-align:left!important;
+  text-transform:none!important;
+  text-shadow:none!important;
+  letter-spacing:normal!important;
+  border:0!important;
+}
+html body > .gacc-contact-footer address{
+  color:#f7f4ec!important;
+  margin:0!important;
+  padding:0!important;
+  font:400 15px/1.65 Arial,Helvetica,sans-serif!important;
+  text-align:left!important;
+  text-transform:none!important;
+  letter-spacing:normal!important;
+  overflow-wrap:anywhere;
+}
+html body > .gacc-contact-footer address strong {color:#fff!important;font-weight:700}
+html body > .gacc-contact-footer a{
+  color:#f8deb0!important;
+  text-decoration:underline!important;
+  text-underline-offset:3px;
+}
+html body > .gacc-contact-footer a:focus-visible{outline:2px solid #f1d294!important;outline-offset:3px}
+@media(max-width:700px){
+  html body > .gacc-contact-footer{padding:23px 20px!important}
+  html body > .gacc-contact-footer .gacc-contact-footer-inner{grid-template-columns:1fr;gap:15px!important}
+  html body > .gacc-contact-footer .gacc-contact-footer-column,
+  html body > .gacc-contact-footer .gacc-contact-footer-column+.gacc-contact-footer-column{
+    padding:0!important;border-left:0!important
+  }
+  html body > .gacc-contact-footer .gacc-contact-footer-column+.gacc-contact-footer-column{
+    border-top:1px solid #d6b77a55!important;padding-top:14px!important
+  }
+}
