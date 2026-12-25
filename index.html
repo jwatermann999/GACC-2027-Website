@@ -2597,42 +2597,56 @@ html body footer.end-footer.gacc-final-goodbye .gacc-goodbye-second-line > .gacc
 }
 </style>
 <style id="gacc-countdown-sponsor-styles">
-/* Original full-width countdown and compact, explicitly labeled sponsor rail. */
+/* Keep original Benjamin Franklin artwork and live number positions unchanged. */
 .hero-shell .gacc-countdown-frame{
-  box-sizing:border-box;width:calc(100vw - 16px);max-width:none;
+  box-sizing:border-box;position:relative;width:calc(100vw - 16px);max-width:none;
   margin-left:calc(50% - 50vw + 8px);margin-right:calc(50% - 50vw + 8px);
   padding:3px;background:#090909;
-  border:3px solid #e5c148;overflow:hidden;
+  border:7px solid #e5c148;box-shadow:inset 0 0 0 1px #fff0ad,0 10px 25px #0005;
+  overflow:hidden;
 }
 html body .hero-shell .gacc-countdown-frame .gacc-ben-panorama{
   width:100%!important;max-width:100%!important;
   margin:0!important;border:0!important;border-radius:0!important;box-shadow:none!important;
 }
 .hero-shell .gacc-countdown-sponsor{
-  box-sizing:border-box;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;
-  gap:8px 24px;width:100%;margin:0;padding:9px 16px;
-  background:#0b0b0c;border:0;border-bottom:2px solid #e5c148;border-radius:0;
+  box-sizing:border-box;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  gap:3px;position:absolute;left:1.2%;bottom:3.3%;width:min(27%,310px);z-index:5;
+  margin:0;padding:8px 12px;
+  background:linear-gradient(145deg,#10100f,#030303);
+  border:3px solid #e5c148;border-radius:5px;box-shadow:0 4px 14px #000a;
   color:#ffe36d;text-decoration:none;text-align:center;
 }
 .hero-shell .gacc-countdown-sponsor:hover,.hero-shell .gacc-countdown-sponsor:focus-visible{
-  background:#211c0e;color:#fff2c2;
+  background:#211c0e;color:#fff2c2;border-color:#fff0a4;
 }
-.hero-shell .gacc-countdown-sponsor:focus-visible{outline:2px solid #ffe283;outline-offset:-3px}
+.hero-shell .gacc-countdown-sponsor:focus-visible{outline:2px solid #ffe283;outline-offset:-5px}
 .hero-shell .gacc-countdown-sponsor-label{
-  font:800 clamp(13px,1.35vw,16px)/1.3 Arial,sans-serif;
-  letter-spacing:.08em;text-transform:uppercase;color:#ffe36d;
+  font:800 clamp(11px,1vw,14px)/1.2 Arial,sans-serif;
+  letter-spacing:.055em;text-transform:uppercase;color:#ffe36d;
 }
 .hero-shell .gacc-countdown-sponsor img{
-  display:block;width:180px;max-width:100%;height:auto;max-height:64px;object-fit:contain;
+  display:block;width:235px;max-width:100%;height:auto;max-height:48px;object-fit:contain;
 }
 .hero-shell .gacc-countdown-sponsor-url{
-  color:#ffe36d;font:700 12px/1.4 Arial,sans-serif;white-space:nowrap;
+  color:#ffe36d;font:700 11px/1.2 Arial,sans-serif;white-space:nowrap;
+}
+/* On small screens the artwork is shallow. Keep the portrait fully visible and
+   the sponsor label readable by moving the same plaque above the artwork. */
+@media(max-width:950px){
+  .hero-shell .gacc-countdown-frame{border-width:5px;padding:2px}
+  .hero-shell .gacc-countdown-sponsor{
+    position:relative;inset:auto;flex-direction:row;flex-wrap:wrap;
+    width:100%;gap:5px 14px;border:0;border-bottom:2px solid #e5c148;
+    border-radius:0;box-shadow:none;padding:8px;
+  }
+  .hero-shell .gacc-countdown-sponsor-label{font-size:12px}
+  .hero-shell .gacc-countdown-sponsor img{width:180px;max-height:35px}
 }
 @media(max-width:700px){
-  .hero-shell .gacc-countdown-frame{width:100vw;margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw);border-width:2px;padding:2px}
-  .hero-shell .gacc-countdown-sponsor{gap:5px 12px;padding:7px 8px}
-  .hero-shell .gacc-countdown-sponsor-label{flex-basis:100%;letter-spacing:.05em;font-size:12px}
-  .hero-shell .gacc-countdown-sponsor img{width:145px;max-height:42px}
+  .hero-shell .gacc-countdown-frame{width:100vw;margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw);border-width:4px}
+  .hero-shell .gacc-countdown-sponsor-label{flex-basis:100%}
+  .hero-shell .gacc-countdown-sponsor img{width:145px}
 }
 </style>
 </head>
