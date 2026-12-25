@@ -271,6 +271,25 @@ body{background:#f5f8ff}
   }
 </style>
 <link rel="stylesheet" href="gacc-mobile-explore-20261224.css?v=1">
+<style id="floor-directory-hero-refresh">/* Approved floor-directory artwork; directory content and layout are deliberately untouched. */
+body.gacc-floor-luxe .floor-hero.floor-hero-refresh{position:relative;isolation:isolate;width:100%;margin-bottom:20px;background:#102f52}
+body.gacc-floor-luxe .floor-hero-refresh>img{display:block;width:100%;height:auto}
+body.gacc-floor-luxe .floor-hero-caption{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;pointer-events:none;padding:18px 15px;color:#fff;background:radial-gradient(ellipse 44% 60% at 50% 43%,rgba(6,28,56,.81) 0%,rgba(6,28,56,.53) 43%,rgba(6,28,56,0) 100%)}
+body.gacc-floor-luxe .floor-hero-caption p{margin:0;text-shadow:0 2px 6px #071d37,0 1px 12px #071d37}
+body.gacc-floor-luxe .floor-hero-caption .floor-hero-kicker{color:#ffefbd;font:700 clamp(10px,1.05vw,15px)/1.35 Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;margin:0 0 8px}
+body.gacc-floor-luxe .floor-hero-caption .floor-hero-title{font:500 clamp(27px,4.4vw,65px)/1.03 Georgia,'Times New Roman',serif;color:#fff9e7;max-width:min(75%,730px);margin:0 0 12px;text-shadow:0 3px 7px #071d37,0 0 20px #071d37}
+body.gacc-floor-luxe .floor-hero-caption .floor-hero-title span{display:block;color:#ffe4a0}
+body.gacc-floor-luxe .floor-hero-caption .floor-hero-date{font:700 clamp(15px,1.85vw,26px)/1.25 Georgia,'Times New Roman',serif;color:#ffe6aa;margin:0 0 6px}
+body.gacc-floor-luxe .floor-hero-caption .floor-hero-location{font:400 clamp(12px,1.2vw,17px)/1.35 Arial,sans-serif;color:#fff}
+@media(max-width:700px){
+ body.gacc-floor-luxe .floor-hero.floor-hero-refresh{width:calc(100% + 24px);margin:0 -12px 15px}
+ body.gacc-floor-luxe .floor-hero-caption{position:static;pointer-events:auto;padding:18px 10px 19px;background:linear-gradient(145deg,#07192e,#15365b);border-top:1px solid #d4ad60}
+ body.gacc-floor-luxe .floor-hero-caption .floor-hero-kicker{font-size:10px;letter-spacing:.1em;margin-bottom:7px}
+ body.gacc-floor-luxe .floor-hero-caption .floor-hero-title{font-size:clamp(28px,8vw,44px);line-height:1.12;max-width:100%;margin-bottom:9px;text-shadow:none}
+ body.gacc-floor-luxe .floor-hero-caption .floor-hero-date{font-size:18px;margin-bottom:5px}
+ body.gacc-floor-luxe .floor-hero-caption .floor-hero-location{font-size:13px;text-shadow:none}
+}
+</style>
 </head>
 
 <body class="gacc-floor-luxe">
@@ -322,8 +341,14 @@ body{background:#f5f8ff}
 
 
 <main class="floor-page">
-  <section class="floor-hero" aria-label="GACC 2027 Floor Map and Dealer Directory, October 27–30, 2027">
-    <img src="GACC-2027-Floor-Directory-Hero.webp" width="1024" height="380" alt="Chicago skyline and GACC 2027 Floor Map &amp; Dealer Directory heading, Donald E. Stephens Convention Center, Rosemont, October 27–30, 2027" fetchpriority="high">
+  <section class="floor-hero floor-hero-refresh" aria-label="GACC 2027 Floor Map and Dealer Directory, October 27–30, 2027">
+    <img src="gacc-floor-directory-hero-2027.webp" width="2172" height="724" alt="Bright Chicago River skyline with historic architecture, collectible coins, currency and an American flag" fetchpriority="high">
+    <div class="floor-hero-caption">
+      <p class="floor-hero-kicker">Great American Coin &amp; Collectibles Show</p>
+      <p class="floor-hero-title">Floor Map &amp; <span>Dealer Directory</span></p>
+      <p class="floor-hero-date">October 27–30, 2027</p>
+      <p class="floor-hero-location">Donald E. Stephens Convention Center<br>Rosemont, Illinois</p>
+    </div>
   </section>
   <div class="floor-shell">
     <section class="floor-intro floor-intro-compact" aria-labelledby="floor-intro-title">
