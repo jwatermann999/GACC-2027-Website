@@ -2648,6 +2648,21 @@ html body .hero-shell .gacc-countdown-frame .gacc-ben-panorama{
   .hero-shell .gacc-countdown-sponsor-label{flex-basis:100%}
   .hero-shell .gacc-countdown-sponsor img{width:145px}
 }
+/* Match the approved mobile layout on desktop: full-width sponsor header
+   above the unchanged image, with the label on its own line. */
+@media(min-width:951px){
+  .hero-shell .gacc-countdown-sponsor{
+    position:relative;inset:auto;flex-direction:row;flex-wrap:wrap;
+    width:100%;gap:5px 16px;margin:0;padding:9px 12px;
+    background:#0b0b0c;border:0;border-bottom:2px solid #e5c148;
+    border-radius:0;box-shadow:none;
+  }
+  .hero-shell .gacc-countdown-sponsor-label{
+    flex-basis:100%;font-size:16px;line-height:1.2;
+  }
+  .hero-shell .gacc-countdown-sponsor img{width:215px;max-height:40px}
+  .hero-shell .gacc-countdown-sponsor-url{font-size:13px}
+}
 </style>
 </head>
 <body class="gacc-unified-luxe gacc-page-home">
