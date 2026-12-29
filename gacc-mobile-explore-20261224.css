@@ -36,3 +36,95 @@ html body .gacc-matched-mobile{display:block!important;width:100%;font-family:Ar
 .gacc-matched-menu-links a[aria-current=page]{background:#e7f0fb!important;border-color:#9c7739!important;color:#153962!important}
 .gacc-matched-menu-links a:hover,.gacc-matched-menu-links a:focus-visible{background:#e7f0fb!important}
 }
+
+/* GACC homepage-matched header on the main interior tabs; keep the podcast page
+   and the homepage untouched. The existing mobile Explore GACC layout remains. */
+@media(min-width:1051px){
+  body:is(.gacc-page-attendee,.gacc-page-dealer,.gacc-floor-luxe,.gacc-page-schedule,.gacc-page-hotels,.gacc-page-sponsors,.gacc-page-news:not(.gacc-page-podcasts),.gacc-page-contact) > .gacc-2027-header{display:none!important}
+  body:is(.gacc-page-attendee,.gacc-page-dealer,.gacc-floor-luxe,.gacc-page-schedule,.gacc-page-hotels,.gacc-page-sponsors,.gacc-page-news:not(.gacc-page-podcasts),.gacc-page-contact) > .gacc-matched-mobile{display:contents!important}
+  .gacc-matched-mobile *{box-sizing:border-box}
+  .gacc-matched-mobile .gacc-matched-dates{
+    position:relative;z-index:11;width:100%;margin:0!important;padding:15px 14px 18px!important;
+    background:linear-gradient(90deg,rgba(176,37,55,.07),transparent 21%,transparent 79%,rgba(20,64,113,.08)),
+      linear-gradient(180deg,#fff 0%,#f0f5fc 100%)!important;
+    border-top:5px solid #b8273b!important;border-bottom:4px solid #d2af70!important;
+    box-shadow:0 7px 17px #122e4f22!important;color:#102d50!important;text-align:center!important;
+  }
+  .gacc-matched-mobile .gacc-matched-kicker{
+    display:block;margin:0 0 10px!important;color:#a72537!important;
+    font:900 clamp(17px,1.6vw,24px)/1.25 Arial,Helvetica,sans-serif!important;
+    letter-spacing:.12em!important;text-transform:uppercase!important;
+  }
+  .gacc-matched-mobile .gacc-matched-date-row{
+    display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));align-items:center;
+    width:min(100%,1060px);margin:0 auto!important;
+  }
+  .gacc-matched-mobile .gacc-matched-date-item{
+    display:flex!important;flex-direction:column;align-items:center;justify-content:center;
+    gap:3px;padding:2px 8px!important;min-width:0
+  }
+  .gacc-matched-mobile .gacc-matched-date-item+.gacc-matched-date-item{border-left:1px solid #b7cadb!important}
+  .gacc-matched-mobile .gacc-matched-year{
+    display:block;color:#183c6b!important;letter-spacing:.02em;
+    font:900 clamp(37px,3.7vw,54px)/1.05 Georgia,"Times New Roman",serif!important;
+    text-shadow:none!important;
+  }
+  .gacc-matched-mobile .gacc-matched-date-item:first-child .gacc-matched-year,
+  .gacc-matched-mobile .gacc-matched-date-item:last-child .gacc-matched-year{color:#a82438!important}
+  .gacc-matched-mobile .gacc-matched-dates time{
+    display:block;color:#193754!important;letter-spacing:.005em;white-space:nowrap;
+    font:600 clamp(18px,1.7vw,25px)/1.2 Arial,Helvetica,sans-serif!important;
+  }
+  .gacc-matched-mobile .gacc-matched-navshell{
+    position:sticky!important;top:0!important;z-index:1000!important;width:100%;margin:0!important;padding:0!important;
+    background:linear-gradient(118deg,#0a101a 0%,#162337 49%,#080d16 100%)!important;
+    border-top:3px solid #fff!important;border-bottom:4px solid #cba65f!important;
+    box-shadow:0 6px 25px #0003!important;
+  }
+  .gacc-matched-mobile .gacc-matched-details{display:none!important}
+  .gacc-matched-mobile .gacc-matched-wide{
+    width:min(calc(100% - 52px),1600px)!important;margin:0 auto!important;padding:10px 0!important;
+    display:grid!important;grid-template-columns:minmax(0,1fr) auto;align-items:center;column-gap:28px;
+  }
+  .gacc-matched-mobile .gacc-matched-wide-links,
+  .gacc-matched-mobile .gacc-matched-wide-actions{
+    position:static!important;display:flex!important;align-items:center!important;
+    margin:0!important;padding:0!important;background:transparent!important;border:0!important;box-shadow:none!important;
+  }
+  .gacc-matched-mobile .gacc-matched-wide-links{
+    grid-row:1;grid-column:1;justify-content:space-between;flex-wrap:wrap;gap:4px 13px;width:100%;
+  }
+  .gacc-matched-mobile .gacc-matched-wide-actions{
+    grid-row:1;grid-column:2;justify-content:flex-end;flex-wrap:nowrap;gap:12px;
+  }
+  .gacc-matched-mobile .gacc-matched-wide-links>a{
+    display:inline-flex!important;align-items:center;justify-content:center;min-height:33px;
+    padding:5px 0 7px!important;margin:0!important;border:0!important;border-bottom:2px solid transparent!important;
+    border-radius:0!important;background:transparent!important;color:#f4f5f7!important;
+    font:700 clamp(11px,.9vw,13px)/1.25 Arial,Helvetica,sans-serif!important;
+    text-align:center!important;text-transform:none!important;white-space:nowrap!important;
+    text-decoration:none!important;box-shadow:none!important;letter-spacing:.01em;
+  }
+  .gacc-matched-mobile .gacc-matched-wide-links>a[aria-current="page"],
+  .gacc-matched-mobile .gacc-matched-wide-links>a:hover,
+  .gacc-matched-mobile .gacc-matched-wide-links>a:focus-visible{
+    color:#f5d58e!important;border-bottom-color:#e5bc66!important;
+  }
+  .gacc-matched-mobile .gacc-matched-wide-actions>a{
+    display:inline-flex!important;align-items:center!important;justify-content:center!important;
+    padding:10px 18px!important;margin:0!important;min-height:42px!important;
+    background:linear-gradient(140deg,#fffdf6,#e8eff7)!important;border:1px solid #d0a65b!important;
+    border-radius:8px!important;color:#15365d!important;text-decoration:none!important;
+    font:700 13px/1.25 Arial,Helvetica,sans-serif!important;white-space:nowrap!important;
+    box-shadow:0 2px 7px #081d362e!important;
+  }
+  .gacc-matched-mobile .gacc-matched-wide-actions>a:hover,
+  .gacc-matched-mobile .gacc-matched-wide-actions>a:focus-visible{background:#fff7df!important}
+  .gacc-matched-mobile a:focus-visible{outline:2px solid #f6d28d!important;outline-offset:3px!important}
+}
+@media(min-width:1051px) and (max-width:1240px){
+  .gacc-matched-mobile .gacc-matched-wide{width:calc(100% - 32px)!important;column-gap:16px}
+  .gacc-matched-mobile .gacc-matched-wide-links{gap:3px 8px}
+  .gacc-matched-mobile .gacc-matched-wide-actions{gap:7px}
+  .gacc-matched-mobile .gacc-matched-wide-actions>a{padding:10px 12px!important}
+}
