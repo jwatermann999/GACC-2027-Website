@@ -48,7 +48,35 @@ body.gacc-page-news main .podcast-card .podcast-listen-links a.podcast-primary:h
 body.gacc-page-podcasts main{min-height:calc(100vh - 390px)}
 body.gacc-page-podcasts main .podcast-section{margin-top:32px}
 body.gacc-page-podcasts main .podcast-card h2{margin:0 0 5px;font-size:clamp(23px,3vw,32px)}
-</style></head><body class="gacc-unified-luxe gacc-page-news gacc-page-podcasts"><div class="gacc-matched-mobile"><div class="gacc-matched-dates" aria-label="Save the dates for the 2027, 2028, and 2029 Great American Coin and Collectibles Shows">
+</style><style id="coin-show-podcast-branding">
+/* Use the podcast's own official cover art, framed in a warm Buffalo-nickel palette. */
+body.gacc-page-podcasts main .podcast-grid{grid-template-columns:minmax(0,1fr)}
+body.gacc-page-podcasts main .article.coinshow-card{
+  display:grid;grid-template-columns:minmax(180px,270px) minmax(0,1fr);gap:clamp(20px,3vw,36px);
+  align-items:center;padding:clamp(18px,3.4vw,35px);
+  background:linear-gradient(126deg,#f9efd7 0%,#fff9ec 45%,#e9ce9c 100%)!important;
+  border:2px solid #c49a52!important;color:#30271e!important;
+  box-shadow:0 14px 34px #0005,inset 0 0 0 1px #fff4d8!important;
+}
+body.gacc-page-podcasts main .coinshow-cover{
+  width:100%;height:auto;max-width:270px;aspect-ratio:1;object-fit:contain;display:block;
+  background:#fff;border:1px solid #bf9b61;border-radius:13px;
+  box-shadow:0 8px 20px #5c3d2938;padding:0;
+}
+body.gacc-page-podcasts main .coinshow-copy{min-width:0;align-self:center}
+body.gacc-page-podcasts main .article.coinshow-card h2{color:#842f2d!important;font:700 clamp(24px,3vw,36px)/1.15 Georgia,"Times New Roman",serif;margin:0 0 9px}
+body.gacc-page-podcasts main .coinshow-card .podcast-hosts{color:#5b4632;margin:0 0 12px}
+body.gacc-page-podcasts main .coinshow-card .podcast-description{color:#372b22;margin:0 0 22px}
+body.gacc-page-podcasts main .coinshow-card .podcast-listen-links a{background:#fff9ed;border-color:#986b32;color:#62391f!important}
+body.gacc-page-podcasts main .coinshow-card .podcast-listen-links a.podcast-primary{background:#842f2d;color:#fff6e2!important;border-color:#8a3d2b}
+body.gacc-page-podcasts main .coinshow-card .podcast-listen-links a:hover{background:#f2dfbb}
+body.gacc-page-podcasts main .coinshow-card .podcast-listen-links a.podcast-primary:hover{background:#64231f}
+@media(max-width:720px){
+  body.gacc-page-podcasts main .article.coinshow-card{grid-template-columns:minmax(0,1fr);gap:22px}
+  body.gacc-page-podcasts main .coinshow-cover{max-width:min(100%,270px);justify-self:center}
+}
+</style>
+</head><body class="gacc-unified-luxe gacc-page-news gacc-page-podcasts"><div class="gacc-matched-mobile"><div class="gacc-matched-dates" aria-label="Save the dates for the 2027, 2028, and 2029 Great American Coin and Collectibles Shows">
   <span class="gacc-matched-kicker">Save the Dates · Rosemont, Illinois</span>
   <div class="gacc-matched-date-row">
     <div class="gacc-matched-date-item"><strong class="gacc-matched-year">2027</strong><time datetime="2027-10-27">October 27–30</time></div>
@@ -98,7 +126,9 @@ body.gacc-page-podcasts main .podcast-card h2{margin:0 0 5px;font-size:clamp(23p
   <section class="podcast-section" aria-label="Featured podcasts">
     <div class="podcast-grid">
     <!-- Add more podcast cards here using the same structure and verified official links. -->
-    <article class="article podcast-card">
+    <article class="article podcast-card coinshow-card">
+      <img class="coinshow-cover" src="https://static.libsyn.com/p/assets/2/1/5/9/215998bb4e974ded/coin_show_podcast-800.png" alt="The Coin Show Podcast cover art featuring two Buffalo nickels" width="800" height="800" decoding="async" referrerpolicy="no-referrer">
+      <div class="coinshow-copy">
       <h2>The Coin Show Podcast</h2>
       <p class="podcast-hosts">Hosted by Mike Nottelmann &amp; Matt Dinger</p>
       <p class="podcast-description">Join Mike and Matt for conversations about rare coins, numismatic news, coin collecting, market insights and the people and stories behind the hobby.</p>
@@ -106,6 +136,7 @@ body.gacc-page-podcasts main .podcast-card h2{margin:0 0 5px;font-size:clamp(23p
         <a class="podcast-primary" href="https://coinshowradio.com/episodes/" target="_blank" rel="noopener noreferrer">Listen to episodes</a>
         <a href="https://www.youtube.com/@TheCoinShow" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
         <a href="https://podcasts.apple.com/us/podcast/the-coin-show-podcast/id467974574" target="_blank" rel="noopener noreferrer">Apple Podcasts</a>
+      </div>
       </div>
     </article>
   </div>
