@@ -416,7 +416,7 @@ body.attendee-hub-page{
 body.attendee-hub-page main.attendee-magical{background:#f0f3f7!important;padding:0 0 42px!important}
 body.attendee-hub-page .approved-attendee{width:100%;max-width:none!important;padding:0 0 36px!important;margin:0!important;background:linear-gradient(180deg,#0a1d36,#142e50 85%,#122a47)!important}
 body.attendee-hub-page .attendee-hero{position:relative;isolation:isolate;min-height:clamp(320px,33.333vw,600px);width:100%;overflow:hidden;display:flex;align-items:center;border-bottom:3px solid #cda55a;background:#07192e}
-body.attendee-hub-page .attendee-hero-art{position:absolute;z-index:-2;width:100%;height:100%;inset:0;object-fit:cover;object-position:center;display:block}
+body.attendee-hub-page .attendee-hero-art{position:absolute;z-index:-2;width:100%;height:100%;inset:0;object-fit:cover;object-position:center 76%;display:block}
 body.attendee-hub-page .attendee-hero:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(3,13,28,.85) 0%,rgba(5,19,37,.65) 27%,rgba(5,19,37,.12) 60%,transparent 75%);pointer-events:none}
 body.attendee-hub-page .attendee-hero-content{width:min(92%,1270px);margin:0 auto;padding:clamp(25px,4vw,65px) 0;color:#fff;text-align:left}
 body.attendee-hub-page .attendee-hero-kicker{font:700 clamp(11px,1vw,15px)/1.4 Arial,sans-serif;letter-spacing:.14em;color:#edd095;margin:0 0 16px;max-width:480px;text-transform:uppercase}
@@ -480,7 +480,7 @@ body.attendee-hub-page footer{background:#081a30!important;color:#e4c68c!importa
 }
 @media(max-width:700px){
   body.attendee-hub-page .attendee-hero{display:block;min-height:0}
-  body.attendee-hub-page .attendee-hero-art{position:relative;inset:auto;width:100%;height:auto;object-fit:contain}
+  body.attendee-hub-page .attendee-hero-art{position:relative;inset:auto;width:100%;height:auto;aspect-ratio:3/1;object-fit:cover;object-position:center 76%}
   body.attendee-hub-page .attendee-hero:after{display:none}
   body.attendee-hub-page .attendee-hero-content{width:100%;padding:24px 19px 26px;background:linear-gradient(145deg,#07192e,#15365b);text-align:center}
   body.attendee-hub-page .attendee-hero-kicker{font-size:11px;margin:0 auto 10px}
@@ -555,7 +555,7 @@ body.attendee-hub-page footer{background:#081a30!important;color:#e4c68c!importa
 
 <section class="approved-attendee" aria-labelledby="approved-attendee-title">
   <div class="attendee-hero">
-    <img class="attendee-hero-art" src="gacc-attendee-hero-2027.webp" width="1800" height="600" alt="Illustrated Chicago lakefront at blue hour with silver and gold coins and an American flag" fetchpriority="high">
+    <img class="attendee-hero-art" src="gacc-attendee-chicago-dusk-photo-2027.png" width="1000" height="666" alt="Photograph of the Chicago skyline across Lake Michigan at dusk" fetchpriority="high">
     <div class="attendee-hero-content">
       <p class="attendee-hero-kicker">GREAT AMERICAN COIN &amp; COLLECTIBLES SHOW</p>
       <h1 id="approved-attendee-title">Attendee <span>Hub</span></h1>
@@ -724,6 +724,7 @@ body.attendee-hub-page footer{background:#081a30!important;color:#e4c68c!importa
 
 <footer>
 Great American Coin &amp; Collectibles Show • 2027
+<div style="font-size:12px;margin-top:8px;line-height:1.5">Header photo: <a href="https://commons.wikimedia.org/wiki/File:Chicago_Skyline_at_Dusk_(17183648975).jpg" style="color:inherit;text-decoration:underline">Chicago Skyline at Dusk by Tony Webster</a>, <a href="https://creativecommons.org/licenses/by/2.0/" style="color:inherit;text-decoration:underline">CC BY 2.0</a> (cropped for display).</div>
 </footer>
 <section class="gacc-contact-footer" aria-label="GACC show contact and venue information">
   <div class="gacc-contact-footer-inner">
